@@ -1,0 +1,1 @@
+export default function App(){return(<div style={{padding:'40px',fontFamily:'Arial'}}><h1>GetScan</h1><p>Site is live</p></div>);}
